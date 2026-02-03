@@ -1,0 +1,20 @@
+{
+  "branches": [
+    {
+      "id": "computer",
+      "name": "Computer Engineering",
+      "semesters": [
+        { "id": "sem4", "name": "Semester IV" }
+      ]
+    },
+    {
+      "id": "mechanical",
+      "name": "Mechanical Engineering",
+      "semesters": [
+        { "id": "sem4", "name": "Semester IV" }
+      ]
+    }
+  ],
+  "divisions": ["A", "B", "C"],
+  "batches": ["A1", "A2", "A3", "A4", "B1", "B2", "B3", "B4", "C1", "C2", "C3", "C4"]
+}

@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "branch": "Computer Engineering",
+    "semester": "IV",
+    "version": "1.0"
+  },
+  "schedule": {
+    "Monday": {
+      "A": [
+        {
+          "startTime": "08:30",
+          "endTime": "09:25",
+          "subject": "OOP (Java) Lab",
+          "type": "Practical",
+          "batch": "A2",
+          "room": "E306",
+          "teacher": "PAM"
+        },
+        {
+          "startTime": "08:30",
+          "endTime": "09:25",
+          "subject": "ES Lab",
+          "type": "Practical",
+          "batch": "A3",
+          "room": "E305",
+          "teacher": "KSD"
+        },
+        {
+           "startTime": "10:30",
+           "endTime": "11:25",
+           "subject": "ES",
+           "type": "Theory",
+           "room": "H203",
+           "teacher": "KSD"
+        },
+        {
+           "startTime": "11:25",
+           "endTime": "12:20",
+           "subject": "EI",
+           "type": "Theory",
+           "room": "H203",
+           "teacher": "SR"
+        }
+      ]
+    },
+    "Tuesday": {
+      "A": [
+        {
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "subject": "Demo Lecture (For Testing)",
+          "type": "Theory",
+          "room": "H-Demo",
+          "teacher": "Mr. Test"
+        }
+      ]
+    },
+    "Wednesday": {},
+    "Thursday": {},
+    "Friday": {},
+    "Saturday": {}
+  }
+}
